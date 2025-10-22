@@ -44,7 +44,12 @@ Developed by: RegisterNumber:*/
 
 **RTL**
 
+![WhatsApp Image 2025-10-19 at 14 26 49_57797aa0](https://github.com/user-attachments/assets/64f628a2-1d32-499a-8ef8-329a20ab37c4)
+
 **Timing Diagram**
+
+<img width="1312" height="293" alt="image" src="https://github.com/user-attachments/assets/21b205ae-5f98-4b02-af79-675e7d5af173" />
+
 
 **Result:**
 
