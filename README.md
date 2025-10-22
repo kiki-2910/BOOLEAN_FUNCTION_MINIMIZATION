@@ -43,8 +43,10 @@ Developed by: RegisterNumber:*/
 **Output:**
 
 **RTL**
+![WhatsApp Image 2025-10-19 at 14 26 49_262afb25](https://github.com/user-attachments/assets/8edd523d-dd19-43d2-a931-abc6abb4dca0)
 
 **Timing Diagram**
+<img width="1312" height="293" alt="image" src="https://github.com/user-attachments/assets/c1758005-3622-49e0-8c9c-8c812eac74fb" />
 
 **Result:**
 
